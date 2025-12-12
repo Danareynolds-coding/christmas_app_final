@@ -1,0 +1,24 @@
+<%- include('../partials/header') %>
+
+  <main class="main" id="main">
+    <div class="box text-center">
+      <p>Profit Of Programs By Production Company:<a href="/production_profit">  HERE</a></p>
+      <p>Production Company Oldies<a href="/production_oldies">  HERE</a></p>
+    </div>
+    <h2 class="text-center">
+      <%= name %>
+    </h2>
+    <% let counter = 0 %>
+    <div class="container">
+      <div class='row'>
+        <% data.forEach(item=> { %>
+          <div class="box col-md-2">
+            <p><a href="/singleProductionCo/<%= item.productionCo_id %>">&#10003 <%= ++counter %> <%= item.productionCo %>
+            </a></p>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+  </main>
+
+  <%- include('../partials/footer') %>

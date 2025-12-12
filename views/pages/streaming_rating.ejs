@@ -1,0 +1,31 @@
+<%- include('../partials/header') %>
+
+    <main class="main" id="main">
+
+        <section class="section">
+            <div class="container mt-4">
+                <h1 class="text-center">
+                    <%= name %>
+                </h1>
+                <div class="row text-center">
+                   
+                        <div class=" box col-4">
+                            <h4>
+                                <%= data.streaming %>
+                            </h4>
+                            <p>
+                                <%= data.title %>
+                            </p>
+                            <p>
+                                <%= data.rating %>
+                            </p>
+                            <p>
+                                <%= data.description %>
+                            </p>
+                        </div>
+                      
+                </div>
+        </div>
+        </section>
+    </main>
+    <%- include('../partials/footer') %>
