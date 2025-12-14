@@ -15,7 +15,7 @@ body{
   font-size: 2em;
 }
 .header{
-  background-image:url('/image/back/blue.jpg');
+  background-image:url('/image/back/snow.jpg');
   background-size: cover;
   background-repeat:no-repeat;
   font-weight: 900;
@@ -26,7 +26,7 @@ body{
   -webkit-text-stroke-color: navy;
 }
 .atag{
-  background-color: white;
+  background-color: rgb(150, 234, 150);
   border-radius: 5px;
   margin-top: 1em;
 }
@@ -93,7 +93,8 @@ ul li a {
   padding: 10px 10px;
   list-style:none;
   font-weight: 900;
-  color:rgb(150, 234, 150);-webkit-text-stroke-width: 1px;
-  -webkit-text-stroke-color: forestgreen;
+  color:rgb(150, 234, 150)
+  ;-webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: rgb(3, 30, 3);
 
 }
